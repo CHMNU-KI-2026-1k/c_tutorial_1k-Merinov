@@ -1,0 +1,3 @@
+C:/Users/Prickly/Documents/university/programming/SreiesCalculation/out/build/x64-debug/CMakeFiles/SeriesCalculation.dir
+C:/Users/Prickly/Documents/university/programming/SreiesCalculation/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/Users/Prickly/Documents/university/programming/SreiesCalculation/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
