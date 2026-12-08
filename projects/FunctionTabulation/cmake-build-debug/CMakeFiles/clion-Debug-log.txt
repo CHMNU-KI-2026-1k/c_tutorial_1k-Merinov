@@ -1,0 +1,4 @@
+"C:\Users\2610513\Documents\environment\CLion 2026.3.1\plugins\cmake\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=C:/Users/2610513/Documents/environment/CLion 2026.3.1/bin/ninja/win/x64/ninja.exe" -G Ninja -S C:\Users\2610513\Documents\programming\projects\FunctionTabulation -B C:\Users\2610513\Documents\programming\projects\FunctionTabulation\cmake-build-debug
+-- Configuring done (0.0s)
+-- Generating done (0.4s)
+-- Build files have been written to: C:/Users/2610513/Documents/programming/projects/FunctionTabulation/cmake-build-debug
